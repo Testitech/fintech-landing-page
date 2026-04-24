@@ -1,0 +1,23 @@
+import Navbar from "./components/ui/navbar";
+import Features from "./landing/Features";
+import Hero from "./landing/Hero";
+import HowItWorks from "./landing/HowItWorks";
+import Marquee from "./landing/Marquee";
+import WhyChooseUs from "./landing/WhyChooseUs";
+
+function App() {
+  return (
+    <>
+      <div className="bg-[#0B0F19] min-h-screen">
+        <Navbar />
+        <Hero />
+        <Marquee />
+        <Features />
+        <HowItWorks/>
+        <WhyChooseUs/>
+      </div>
+    </>
+  );
+}
+
+export default App;
