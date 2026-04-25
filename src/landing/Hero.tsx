@@ -24,14 +24,14 @@ export default function Hero() {
         <div className="flex items-center gap-4 pt-4">
           <a
             href="/"
-            className="bg-[#22D3EE] text-black px-6 py-3 rounded-full font-semibold hover:opacity-90 transition"
+            className="cursor-pointer w-full sm:w-auto px-8 py-3 rounded-xl bg-indigo-500 hover:bg-indigo-400 text-white text-sm font-semibold transition-colors duration-200"
           >
             Get Started
           </a>
 
           <a
             href="/"
-            className="border border-indigo-400 text-indigo-200 px-6 py-3 rounded-full hover:bg-white/10 transition"
+            className="cursor-pointer w-full sm:w-auto px-8 py-3 rounded-xl border border-white/10 text-white/80 hover:bg-white/5 hover:border-white/20 text-sm font-semibold transition-all duration-200"
           >
             Learn More &rarr;
           </a>
