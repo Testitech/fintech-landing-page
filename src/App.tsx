@@ -1,4 +1,5 @@
 import Navbar from "./components/ui/navbar";
+import CTA from "./landing/CTA";
 import Features from "./landing/Features";
 import Hero from "./landing/Hero";
 import HowItWorks from "./landing/HowItWorks";
@@ -13,8 +14,9 @@ function App() {
         <Hero />
         <Marquee />
         <Features />
-        <HowItWorks/>
-        <WhyChooseUs/>
+        <HowItWorks />
+        <WhyChooseUs />
+        <CTA />
       </div>
     </>
   );
