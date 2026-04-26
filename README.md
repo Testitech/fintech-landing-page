@@ -1,75 +1,93 @@
-# React + TypeScript + Vite
+# Vaultly 💜
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern fintech web app built for speed, security, and clarity. Vaultly helps users send, save, and manage their money smarter — all in one place.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Tech Stack
 
-## React Compiler
+- **React** + **TypeScript**
+- **Tailwind CSS** — utility-first styling
+- **GSAP** + **@gsap/react** — animations & marquee
+- **Heroicons** — icon library
+- **tailwind-merge** — conflict-free class merging
+- **Vite** — build tool
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+---
 
-Note: This will impact Vite dev & build performances.
+## Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+Make sure you have **Node.js** (v18+) and **npm** installed.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Installation
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+```bash
+# Clone the repo
+git clone https://github.com/yourusername/vaultly.git
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+# Navigate into the project
+cd vaultly
+
+# Install dependencies
+npm install
+
+# Start the dev server
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+The app will be running at `http://localhost:5173`
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+---
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Project Structure
+
 ```
+vaultly/
+├── public/
+│   ├── favicon.svg
+│   └── og-image.png
+├── src/
+│   ├── assets/
+│   │   └── logo/         # Brand partner logos (SVGs)
+│   ├── components/
+│   │   ├── Navbar.tsx
+│   │   ├── Features.tsx
+│   │   ├── WhyChooseUs.tsx
+│   │   ├── Marquee.tsx
+│   │   └── CTA.tsx
+│   ├── App.tsx
+│   └── main.tsx
+├── index.html
+├── tailwind.config.ts
+└── tsconfig.json
+```
+
+---
+
+## Brand Colors
+
+| Token       | Hex       | Usage                        |
+|-------------|-----------|------------------------------|
+| Primary     | `#1D164D` | Navbars, cards, surfaces     |
+| Secondary   | `#6366F1` | Buttons, links, active states|
+| Accent      | `#22D3EE` | Highlights, stats, hover     |
+| Background  | `#0B0F19` | Page background              |
+
+---
+
+## Scripts
+
+```bash
+npm run dev       # Start development server
+npm run build     # Production build
+npm run preview   # Preview production build
+npm run lint      # Run ESLint
+```
+
+---
+
+## License
+
+MIT © Vaultly

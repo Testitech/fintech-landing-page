@@ -12,7 +12,10 @@ function App() {
       <div className="bg-[#0B0F19] min-h-screen">
         <Navbar />
         <Hero />
+        <br />
+        <br />
         <Marquee />
+        <Marquee isReversed />
         <Features />
         <HowItWorks />
         <WhyChooseUs />
