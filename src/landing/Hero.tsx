@@ -2,7 +2,7 @@ import mockUp from "../assets/img/01.jpg";
 
 export default function Hero() {
   return (
-    <header className="flex flex-col lg:flex-row items-center justify-between w-full py-24 px-6 lg:px-16 gap-12">
+    <header id="home" className="flex flex-col lg:flex-row items-center justify-between w-full py-24 px-6 lg:px-16 gap-12">
       <div className="w-full lg:w-1/2 space-y-6">
         <span className="inline-block bg-[#22D3EE]/10 text-[#22D3EE] px-4 py-1 rounded-full text-sm font-medium ring ring-[#243c41]">
           Send Money Smarter. Faster. Safer.

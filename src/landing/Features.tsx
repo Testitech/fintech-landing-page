@@ -49,7 +49,7 @@ export default function Features() {
   ];
 
   return (
-    <section className="bg-[#0B0F19] py-24 px-4 md:px-6 flex items-center justify-center">
+    <section id="features" className="bg-[#0B0F19] py-24 px-4 md:px-6 flex items-center justify-center">
       <div className="max-w-6xl mx-auto space-y-16">
         {/* Header */}
         <div className="text-center">

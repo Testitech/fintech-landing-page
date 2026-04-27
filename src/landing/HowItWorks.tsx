@@ -18,7 +18,7 @@ export default function HowItWorks() {
   ];
 
   return (
-    <section className="py-24 px-4 md:px-6 bg-[#0B0F19] flex items-center justify-center">
+    <section id="about" className="py-24 px-4 md:px-6 bg-[#0B0F19] flex items-center justify-center">
       <div className="max-w-6xl mx-auto space-y-16">
         {/* Header */}
         <div className="text-center space-y-4">
@@ -37,19 +37,19 @@ export default function HowItWorks() {
         <br />
         <br />
 
-        {/* Steps */}
+
         <div className="grid md:grid-cols-3 gap-8 relative">
           {steps.map((step, index) => (
             <div
               key={index}
               className="relative flex flex-col items-center text-center gap-4"
             >
-              {/* Connector line */}
+              
               {index !== steps.length - 1 && (
-                <div className="hidden md:block absolute top-8 right-[-50%] w-full h-[1px] bg-white/10"></div>
+                <div className="hidden md:block absolute top-8 right-[-50%] w-full h-px bg-white/10"></div>
               )}
 
-              {/* Number */}
+            
               <div className="w-16 h-16 rounded-full bg-indigo-500/10 border border-indigo-400/20 flex items-center justify-center">
                 <span className="text-indigo-400 font-bold text-lg">
                   {step.number}

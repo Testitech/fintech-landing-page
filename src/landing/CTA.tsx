@@ -1,6 +1,6 @@
 export default function CTA() {
   return (
-    <section id="cta" className="py-24 px-4 md:px-6 bg-[#0B0F19] flex items-center justify-center">
+    <section id="pricing" className="py-24 px-4 md:px-6 bg-[#0B0F19] flex items-center justify-center">
       <div className="max-w-4xl w-full mx-auto">
         <div className="relative bg-[#1D164D]/60 border border-indigo-400/20 rounded-3xl p-10 md:p-16 overflow-hidden">
           <div className="absolute -top-10 left-1/2 -translate-x-1/2 w-72 h-40 bg-indigo-500/25 blur-3xl rounded-full pointer-events-none" />
